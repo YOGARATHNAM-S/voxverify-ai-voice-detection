@@ -1,0 +1,7 @@
+{
+  "name": "VoxVerify AI - Voice Detection",
+  "description": "A sophisticated AI-driven tool to detect whether a voice sample is human or AI-generated across five languages: Tamil, English, Hindi, Malayalam, and Telugu.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
