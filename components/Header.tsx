@@ -46,7 +46,7 @@ const Header: React.FC = () => {
 
           {/* GitHub Profile Link */}
           <a 
-            href="https://github.com" 
+            href="https://github.com/YOGARATHNAM-S/voxverify-ai-voice-detection.git" 
             target="_blank" 
             rel="noopener noreferrer"
             className="p-2 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
